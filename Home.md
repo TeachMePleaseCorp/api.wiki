@@ -15,14 +15,14 @@ Accept: application/vnd.teachmeplease-v1+json
 Все запросы к API выполняются на хост `api.teachmeplease.com` через протокол HTTPS. Формат запросов и ответов &mdash; JSON:
 
 ```
-$ curl -v -H 'Accept:application/vnd.teachmeplease-v1+json' \
+$ curl -v -H 'Accept: application/vnd.teachmeplease-v1+json' \
     api.teachmeplease.com/version
 *   Trying ::1...
 * Connected to api.tmp.com (::1) port 3000 (#0)
 > GET /version HTTP/1.1
 > Host: api.tmp.com:3000
 > User-Agent: curl/7.43.0
-> Accept:application/vnd.teachmeplease-v1+json
+> Accept: application/vnd.teachmeplease-v1+json
 >
 < HTTP/1.1 200 OK
 < Content-Type: application/json
