@@ -16,25 +16,27 @@ Accept: application/vnd.teachmeplease-v1+json
 
 ```
 $ curl -v -H 'Accept: application/vnd.teachmeplease-v1+json' \
-    api.teachmeplease.com/version
-*   Trying ::1...
-* Connected to api.tmp.com (::1) port 3000 (#0)
+    https://api.teachmeplease.com/version
+*   Trying 54.70.108.87...
+* Connected to api.teachmeplease.com (54.70.108.87) port 443 (#0)
 > GET /version HTTP/1.1
-> Host: api.tmp.com:3000
+> Host: api.teachmeplease.com
 > User-Agent: curl/7.43.0
 > Accept: application/vnd.teachmeplease-v1+json
 >
-< HTTP/1.1 200 OK
-< Content-Type: application/json
+< HTTP/1.1 200 OK< Content-Type: application/json
 < Content-Length: 16
-< ETag: W/"67bcb8bad58a7f0d34e78e0825795352"
-< Cache-Control: max-age=0, private, must-revalidate
-< X-Request-Id: c6986ca6-978b-4f98-8174-8476d5cc0ebd
-< X-Runtime: 0.015012
 < Connection: keep-alive
-< Server: thin
+< Status: 200 OK
+< Cache-Control: max-age=0, private, must-revalidate
+< ETag: W/"67bcb8bad58a7f0d34e78e0825795352"
+< X-Runtime: 0.001863
+< X-Request-Id: 5bbfaccf-32b6-4e13-9549-c912533bf8ef
+< Date: Fri, 10 Feb 2017 15:05:09 GMT
+< X-Powered-By: Phusion Passenger 5.1.0
+< Server: nginx/1.10.2 + Phusion Passenger 5.1.0
 <
-* Connection #0 to host api.tmp.com left intact
+* Connection #0 to host api.teachmeplease.com left intact
 {"version":"v1"}
 ```
 
