@@ -37,3 +37,11 @@ $ curl -v -H 'Accept: application/vnd.teachmeplease-v1+json' \
 * Connection #0 to host api.tmp.com left intact
 {"version":"v1"}
 ```
+
+## Ресурсы
+
+### Типы организаций (`organization_types`)
+
+#### GET `/organization_types`
+
+Возвращает список всех типов организаций.
