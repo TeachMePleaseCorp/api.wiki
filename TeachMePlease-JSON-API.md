@@ -1,0 +1,1 @@
+В текущем репозитории описаны ресурсы, составляющие JSON API сайта [TeachMePlease](teachmeplease.ru). Для решения возникших вопросов воспользуйтесь [Issues](https://github.com/TeachMePleaseCorp/api/issues) репозитория или контактными данными, расположенными внизу страницы.
