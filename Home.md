@@ -87,7 +87,7 @@ $ curl -v -H 'Accept: application/vnd.teachmeplease-v1+json' \
 
 #### Ответ
 
-Ответ на успешный запрос представляет собой массив объектов типа [OrganizationType](#organization_type).
+Ответ на успешный запрос представляет собой массив объектов типа [OrganizationType](#organizationtype).
 
 ## Способ обучения (LessonMethod)
 
@@ -101,4 +101,4 @@ $ curl -v -H 'Accept: application/vnd.teachmeplease-v1+json' \
 
 #### Ответ
 
-Ответ на успешный запрос представляет собой массив объектов типа [LessonMethod](#lesson_method).
+Ответ на успешный запрос представляет собой массив объектов типа [LessonMethod](#lessonmethod).
