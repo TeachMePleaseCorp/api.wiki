@@ -111,6 +111,8 @@ $ curl -v -H 'Accept: application/vnd.teachmeplease-v1+json' \
 
 Ответ на успешный запрос представляет собой массив объектов типа [LessonMethod](#lessonmethod).
 
+## Тег (Tag)
+
 ### GET `/tags`
 
 Возвращает список всех тегов.
